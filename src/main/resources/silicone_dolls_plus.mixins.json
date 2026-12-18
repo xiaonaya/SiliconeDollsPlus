@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.anvilcraft.rg.sdp.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CommandSourceStackMixin",
+    "FakePlayerMixin",
+    "GameModeCommandMixin",
+    "KillCommandMixin",
+    "KickCommandMixin",
+    "MobTargetMixin",
+    "SleepStatusMixin"
+  ],
+  "client": [
+    "SkinMixin",
+    "PlayerInfoSkinMixin",
+    "ToyDimensionsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

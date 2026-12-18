@@ -1,0 +1,45 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "GNU LGPL 3.0"
+
+[[mods]]
+modId = "silicone_dolls_plus"
+version = "1.0.0"
+displayName = "SiliconeDolls Plus"
+authors = "Doubao"
+description = '''SiliconeDolls 附属：生成已有玩家的玩偶、附身 / 返回身体、独立背包、死亡复活。'''
+
+[[mixins]]
+config = "silicone_dolls_plus.mixins.json"
+
+# Chat Heads 是可选的：没装时这组 mixin 不参与，不影响游戏启动。
+[[mixins]]
+config = "silicone_dolls_plus.chat_heads.mixins.json"
+
+[[dependencies.silicone_dolls_plus]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.silicone_dolls_plus]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.silicone_dolls_plus]]
+modId = "silicone_dolls"
+type = "required"
+versionRange = "[1.0.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.silicone_dolls_plus]]
+modId = "rolling_gate"
+type = "required"
+versionRange = "[1.1.0,)"
+ordering = "AFTER"
+side = "BOTH"
